@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+}
+
+.parallax {
+    min-height: 100vh;
+    background-attachment: fixed; 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.bg-cat-1 {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/b/bb/Kittens_at_play.jpg");
+}
+
+.bg-cat-2 {
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/800px-Cat03.jpg");
+}
+
+.caption {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 25px 45px;
+    font-size: 32px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    border-radius: 8px;
+    backdrop-filter: blur(4px); 
+}
+
+.black-block {
+    background-color: #000000;
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    font-size: 24px;
+    line-height: 1.6;
+    font-style: italic;
+}
