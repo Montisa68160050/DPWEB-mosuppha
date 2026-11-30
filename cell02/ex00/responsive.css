@@ -1,0 +1,28 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+}
+
+table {
+    width: 100vw;
+    height: 100vh;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+td {
+    width: 50%;
+    border: 1px solid black;
+    padding-left: 10px;
+    word-wrap: break-word;
+}
+
+.first-cell {
+    background-color: #b7c679;
+}
+
+.second-cell {
+    background-color: #f4b89f;
+}
