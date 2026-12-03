@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>42 Brew | Minimal Cafe for Pisciners</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">42 BREW</a>
+        <ul class="nav-links">
+            <li><a href="#home">หน้าแรก</a></li>
+            <li><a href="#menu">เมนูแนะนำ</a></li>
+            <li><a href="#random">สุ่มเครื่องดื่ม</a></li>
+            <li><button id="themeBtn" class="btn-theme">Dark Mode</button></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">Open 24/7 for 42 Bangkok</span>
+            <h1>เติมคาเฟอีน ก่อนลุยโค้ดต่อที่ 42 Brew</h1>
+            <p>คาเฟ่สไตล์มินิมอลสำหรับชาว Piscine ที่ต้องการมุมสงบพักสายตา หรือกาแฟดีๆ สักแก้วก่อนเข้าห้อง Cluster</p>
+            <a href="#menu" class="btn-primary">ดูเมนูซิกเนเจอร์</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="42 Brew Minimal Coffee">
+        </div>
+    </header>
+
+    <section id="menu" class="section">
+        <h2>Signature Menu</h2>
+        <p class="section-desc">3 เมนูยอดฮิตที่ช่วยชีวิตชาว Piscine มาแล้วนับไม่ถ้วน</p>
+
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=600&q=80" alt="Iced Americano">
+                <div class="menu-info">
+                    <div class="menu-header">
+                        <h3>Iced Americano</h3>
+                        <span class="price">65 ฿</span>
+                    </div>
+                    <p>เอสเพรสโซ่ช็อตคั่วกลาง ผสมน้ำเย็นจัด สดชื่น ตาสว่างพร้อมแก้บั๊ก</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80" alt="Dirty Coffee">
+                <div class="menu-info">
+                    <div class="menu-header">
+                        <h3>Dirty Coffee</h3>
+                        <span class="price">85 ฿</span>
+                    </div>
+                    <p>นมเย็นจัดสูตรพิเศษ ราดด้วยช็อตกาแฟร้อนเข้มข้นด้านบน ละมุนลงตัว</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80" alt="Matcha Latte">
+                <div class="menu-info">
+                    <div class="menu-header">
+                        <h3>Matcha Latte</h3>
+                        <span class="price">80 ฿</span>
+                    </div>
+                    <p>มัทฉะแท้จากญี่ปุ่นตีกับนมสด หอมกลมกล่อม ช่วยให้มีสมาธิยาวนาน</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="random" class="section">
+        <div class="random-box">
+            <h2>คิดไม่ออกว่าจะสั่งอะไรดี?</h2>
+            <p class="section-desc">ให้ระบบช่วยเลือกเครื่องดื่มที่เหมาะกับพลังสมองของคุณตอนนี้</p>
+
+            <div class="random-result">
+                <h3 id="drinkName">กดปุ่มด้านล่างเพื่อสุ่มเมนู!</h3>
+                <p id="drinkReason">พร้อมแนะนำเมนูคู่ใจสำหรับโค้ดดิ้งวันนี้</p>
+            </div>
+
+            <button id="randomBtn" class="btn-primary">สุ่มเมนูให้หน่อย</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 42 Brew Cafe | Discovery Piscine Rush Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
